@@ -20,6 +20,10 @@
   <a href="SECURITY.md">Security</a>
 </p>
 
+## Start with a contributor example
+
+[Copy a starter folder](examples) to build your first connector or automation template, then follow [Start in five minutes](#start-in-five-minutes). This repository is for contributions that the Famulor team reviews; a merged pull request does not, by itself, publish an entry in the app. For importable assistant prompts instead, go to [Famulor Examples](https://github.com/Famulor-SI/examples).
+
 ## What you can add
 
 | Entry | What Famulor users get | Folder |
